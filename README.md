@@ -1,4 +1,5 @@
-# devops-path
+# DevOps-MyPath
+
 
 Учебная платформа по DevOps, которую я строю и сопровождаю как DevOps-проект.
 
