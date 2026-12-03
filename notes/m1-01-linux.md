@@ -5,9 +5,13 @@
 - Внедрил настройки Советника WSL в терминал, оформил команды
 - Тренировка в играх для изучения Linux: Linux Survival, Terminus, Overthewire.
 - Узнал об интересном способе сохранении информации при работе с WSL через терминал без использовании мыши сразу в файл. 
-команда-шаблон: ssh user@host -p порт 'команда' >> файл
+команда-шаблон: `ssh user@host -p порт 'команда' >> файл`
 Пример:
-ssh user@host.org -p 2220 'cat inhere/...Hiding-From-You' >> ~/projects/bandit/passwords.txt
+
+```bash
+ssh user@host -p 2220 'cat файл' >> ~/projects/bandit/passwords.txt
+```
+
 ## Что непонятно
 - Большой объём новых терминов
 
