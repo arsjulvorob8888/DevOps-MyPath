@@ -7,7 +7,7 @@
 - Узнал об интересном способе сохранении информации при работе с WSL через терминал без использовании мыши сразу в файл. 
 команда-шаблон: ssh user@host -p порт 'команда' >> файл
 Пример:
-ssh bandit3@bandit.labs.overthewire.org -p 2220 'cat inhere/...Hiding-From-You' >> ~/projects/bandit/passwords.txt
+ssh user@host.org -p 2220 'cat inhere/...Hiding-From-You' >> ~/projects/bandit/passwords.txt
 ## Что непонятно
 - Большой объём новых терминов
 
